@@ -1,0 +1,1 @@
+// Mappt Messages vom Protokol (wie clipboard) auf die einzelnen Plugins aus src/plugins/*.rs (probally über struct const)
